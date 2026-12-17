@@ -20,7 +20,7 @@ export const services: Service[] = [
     slug: "mantenimiento-jardines-huertos", name: "Mantenimiento de jardines y huertos", eyebrow: "Cuidado en el tiempo",
     summary: "Un acompañamiento atento a las necesidades reales de tu jardín o huerto.",
     description: "Cada jardín o huerto tiene sus propias características, tiempos y necesidades. El trabajo se adapta a las condiciones de tu espacio y a las necesidades de cada planta.",
-    image: "/images/carol-flores.webp", imageAlt: "Carol sonríe entre las flores de su jardín", duration: "Bloques de 2 a 4 horas",
+    image: "/images/carol-mantenimiento-jardines.webp", imageAlt: "Carol sonríe mientras cuida las plantas y flores de su jardín ecológico", duration: "Bloques de 2 a 4 horas",
     mode: "Visitas presenciales programadas. Frecuencia semanal, quincenal o mensual, a convenir.", location: "Mérida y zonas cercanas",
     topics: ["Poda y cuidado general", "Deshierbe selectivo manual", "Abonado ecológico y mejora del suelo", "Revisión y ajuste del riego", "Prevención natural de plagas y enfermedades", "Limpieza de bancales o canteros", "Otras tareas según las necesidades del espacio"],
     cta: "Consultar mantenimiento", message: "Hola, Carol. Me interesa el servicio de mantenimiento de jardines y huertos. ¿Podrías contarme sobre disponibilidad?",

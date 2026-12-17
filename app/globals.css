@@ -167,3 +167,7 @@ body {font-size:17px;line-height:1.7}
   .about-prose>p:first-child {margin-top:0}
   .service-card-simple .service-photo img,.service-simple-photo img {object-fit:contain!important;object-position:center center!important}
 }
+@media (min-width:761px) {
+  .service-photo[href="/servicios/mantenimiento-jardines-huertos"] {width:100%;min-width:0;align-self:stretch}
+  .service-photo[href="/servicios/mantenimiento-jardines-huertos"] img {object-fit:cover!important;object-position:center 16%!important}
+}
