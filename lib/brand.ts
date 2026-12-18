@@ -1,6 +1,6 @@
 export const brand = {
   name: "Carol en Verde",
-  whatsapp: "56954263765",
+  whatsapp: "584221404177",
   location: "Estado Mérida, Venezuela",
   instagram: "https://www.instagram.com/carolenverde/",
   tiktok: "https://www.tiktok.com/@carolenverde",
