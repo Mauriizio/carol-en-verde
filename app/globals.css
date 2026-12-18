@@ -171,3 +171,44 @@ body {font-size:17px;line-height:1.7}
   .service-photo[href="/servicios/mantenimiento-jardines-huertos"] {width:100%;min-width:0;align-self:stretch}
   .service-photo[href="/servicios/mantenimiento-jardines-huertos"] img {object-fit:cover!important;object-position:center 16%!important}
 }
+
+
+/* Service cards: consistent edge-to-edge photo treatment.
+ * Portrait shots fill the landscape desktop card with a subject-specific focal point.
+ * On mobile preserve approved portraits; only the narrow succulents image needs cover.
+ * Detail pages deliberately keep their own, uncropped portrait styles. */
+@media (min-width:761px) {
+  .service-card-simple .service-photo {
+    min-width:0;
+    overflow:hidden;
+  }
+  .service-card-simple .service-photo img {
+    display:block;
+    width:100%!important;
+    height:100%!important;
+    object-fit:cover!important;
+    object-position:center center!important;
+    transform:none!important;
+  }
+  .service-card-simple .service-photo[href="/servicios/mantenimiento-jardines-huertos"] img {
+    object-position:center 16%!important;
+  }
+  .service-card-simple .service-photo[href="/servicios/huerto-desde-cero"] img {
+    object-position:center 20%!important;
+  }
+  .service-card-simple .service-photo[href="/servicios/jardin-natural"] img {
+    object-position:center 25%!important;
+  }
+  .service-card-simple .service-photo[href="/servicios/cuidado-suculentas"] img {
+    object-position:center 30%!important;
+  }
+}
+@media (max-width:760px) {
+  .service-card-simple .service-photo[href="/servicios/cuidado-suculentas"] img {
+    width:100%!important;
+    height:100%!important;
+    object-fit:cover!important;
+    object-position:center 36%!important;
+    transform:none!important;
+  }
+}
