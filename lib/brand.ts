@@ -40,7 +40,7 @@ export const services: Service[] = [
     description: "Un jardín natural se adapta a su entorno. En esta asesoría puedes explorar plantas nativas y resistentes, y organizar un espacio verde que puedas cuidar con confianza.",
     image: "/images/carol-flores.webp", imageAlt: "Carol entre plantas y flores de su jardín", duration: "1 hora",
     mode: "Presencial o por videollamada", location: "Presencial en el estado Mérida o a distancia por videollamada",
-    topics: ["Plantas nativas y especies resistentes al clima", "Diseño y organización de canteros o jardineras", "Jardines de bajo mantenimiento", "Requerimientos de luz y riego eficiente", "Sustratos y abonos naturales", "Problemas específicos de tus plantas"],
+    topics: ["Te explico sobre la importancia de tener plantas nativas y especies resistentes al clima", "Diseño y organización de canteros o jardineras", "Jardines de bajo mantenimiento", "Requerimientos de luz y riego eficiente", "Sustratos y abonos naturales", "Problemas específicos de tus plantas"],
     cta: "Quiero mejorar mi jardín", message: "Hola, Carol. Me interesa la asesoría de jardín natural para principiantes. ¿Podrías contarme sobre disponibilidad?",
   },
   {
